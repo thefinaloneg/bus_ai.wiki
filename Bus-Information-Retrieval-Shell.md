@@ -6,4 +6,6 @@
 
 3. Idea: Heavily utilize the next stop id parameter. When the next stop changes, we can say the bus has reached a particular stop. When the bus reaches the destination stop, then consider that a "full route".
 
-4. Call this periodically on all buses in the route. 
+4. Call this periodically on all buses in the route.
+
+5. Ideally run it on all the stops too.
