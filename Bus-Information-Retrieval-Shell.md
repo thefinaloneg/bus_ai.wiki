@@ -8,4 +8,4 @@
 
 4. Call this periodically on all buses in the route.
 
-5. Ideally run it on all the stops too.
+5. Ideally run it on all the routes too.
